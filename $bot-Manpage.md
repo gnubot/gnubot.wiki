@@ -1,0 +1,7 @@
+## What does `$bot` mean?
+`$bot` is primarily used for GnuBot commands.
+## What commands use `$bot`?
+* `install`: Install a package
+* `uninstall`: Uninstall an installed package
+* `settings`: Change the default options for the `(un)install` command
+* `license`: Display the text of the GNU GPL
