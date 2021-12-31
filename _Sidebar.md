@@ -1,0 +1,1 @@
+<div align=center>If you haven't already used GnuBot, but used Homebrew before, be sure to check out <a href=/gnubot/gnubot/wiki/GnuBot-v.s.-Homebrew>GnuBot v.s. Homebrew</a>!</div>
