@@ -1,2 +1,2 @@
 ## Support
-As "*[Homebrew](https://brew.sh)*" is designed for macOS and Linux, and GNU is based on Unix, Brew may have limited support on GNU. "GnuBot" is a solution to keep GNU stand for "Gnu is not Unix".
+As "*[Homebrew](https://brew.sh)*" is designed for macOS and Linux, and GNU is based on Unix, Brew may have limited support on GNU. "GnuBot" is a solution to this problem, built on R. *Note: The R build runs on Mac.*
