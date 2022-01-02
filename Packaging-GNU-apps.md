@@ -4,4 +4,4 @@ GnuBot adds packages to a GNU computer in 3 simple steps:
 3. Finished!
 
 Below is how it looks in flows:
-![Flow](https://raw.githubusercontent.com/gnubot/gnubot/f6de7296e006b6ee0c014cd6507f1f68cb666bf0/gnubot-packaging-flow.svg)
+![Flow](https://raw.githubusercontent.com/gnubot/gnubot/main/gnubot-packaging-flow.svg)
