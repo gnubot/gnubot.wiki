@@ -6,4 +6,4 @@ The [package community](https://github.com/gnubot/gnubot/discussions/categories/
 
 However, the community **does** allow *researches* into piracy, since these are anyway not for illegal purposes.
 
-Any pirated software on the community will be removed for legal reasons, and the user that shared the software.
+Any pirated software on the community will be removed for legal reasons, and the user that shared the software may be terminated by GitHub due to piracy.
