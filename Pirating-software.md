@@ -2,3 +2,5 @@
 
 ## Piracy on the PkgCommunity
 The [package community](https://github.com/gnubot/gnubot/discussions/categories/package-community) does not permit sharing pirated software regardless of if they shared legal software before. However, the community **does** allow *researches* into piracy, since these are anyway not for illegal purposes.
+
+Any pirated software on the community will be removed for legal reasons.
