@@ -2,7 +2,7 @@
 
 ## Piracy on the PkgCommunity
 The [package community](https://github.com/gnubot/gnubot/discussions/categories/package-community) does not permit sharing pirated software regardless of if they shared legal software before (according to [law](https://www.riaa.com/resources-learning/about-piracy/)):
-> It's not a personal use – in fact, it's illegal – to give away the copy or lend it to others for copying. The owners of copyrighted music have the right to use protection technology to allow or prevent copying.
+> It's not a personal use – in fact, it's illegal – to give away the copy or lend it to others for copying.
 
 However, the community **does** allow *researches* into piracy, since these are anyway not for illegal purposes.
 
